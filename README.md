@@ -2,9 +2,13 @@
   <img src="assets/banner.png" alt="AGY Lazy Prompt — 1-Click Prompts & AI Replies for Google Antigravity" width="100%" />
 </p>
 
+<p align="center">
+  <strong>English</strong> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.zh-CN.md">简体中文</a>
+</p>
+
 # AGY Lazy Prompt
 
-> **Stop retyping the same steering prompts.** **AGY Lazy Prompt** adds a native right-hand Side Pane to **Google Antigravity** with **phase-aware AI reply suggestions**, **1-click saved prompts** (drag-to-reorder, `{{input}}` variables, JSON import/export), and a **docked Quick Composer** — sending **real User chat messages** via Antigravity's official MCP Apps SDK while powering silent background suggestions on Antigravity's built-in models with **zero API keys**, **zero external CLIs**, and **zero leftover sidebar chats**.
+> **Stop retyping the same steering prompts.** **AGY Lazy Prompt** adds a native right-hand Side Pane (**Lazy Prompt**) to **Google Antigravity** with **phase-aware AI reply suggestions**, **1-click saved prompts** (drag-to-reorder, `{{input}}` variables, JSON import/export), and an **on-demand Quick Composer** — sending **real User chat messages** via Antigravity's official MCP Apps SDK while powering silent background suggestions on Antigravity's built-in models with **zero API keys**, **zero external CLIs**, and **zero leftover sidebar chats**.
 
 ---
 
