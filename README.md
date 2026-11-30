@@ -55,13 +55,13 @@ AGY Lazy Prompt combines the best of Antigravity's **MCP Apps SDK (`@modelcontex
 
 ```mermaid
 flowchart LR
-  UI["AGY Lazy Prompt MCP App (ui/dist/app.html)"] -->|app.sendMessage + updateModelContext| Chat["Active Antigravity Chat (Real User Bubble)"]
-  UI <-->|app-only tools/call| MCP["MCP Server (server/mcp-server.mjs, 0 runtime deps)"]
-  Hook["SessionStart + Stop Hook (non-blocking)"] -->|active-session.json (0600)| Store[("~/.config/antigravity-prompt-deck")]
+  UI["Lazy Prompt MCP App (ui/dist/app.html)"] -->|"app.sendMessage + updateModelContext"| Chat["Active Antigravity Chat (Real User Bubble)"]
+  UI <-->|"app-only tools/call"| MCP["MCP Server (server/mcp-server.mjs, 0 runtime deps)"]
+  Hook["SessionStart + Stop Hook (non-blocking)"] -->|"active-session.json (0600)"| Store[("~/.config/antigravity-prompt-deck")]
   MCP <--> Store
-  Hook -.->|202 Auto-Suggest| Bridge["Headless Sidecar Bridge (127.0.0.1 + X-Bridge-Token)"]
-  MCP <-->|/suggest| Bridge
-  Bridge -->|Create -> Poll -> Verified Delete| Conv["ConversationService (Fast / Balanced / Deep)"]
+  Hook -.->|"202 Auto-Suggest"| Bridge["Headless Sidecar Bridge (127.0.0.1 + X-Bridge-Token)"]
+  MCP <-->|"/suggest"| Bridge
+  Bridge -->|"Create → Poll → Verified Delete"| Conv["ConversationService (Fast / Balanced / Deep)"]
 ```
 
 ---
