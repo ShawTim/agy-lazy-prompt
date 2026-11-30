@@ -22,19 +22,26 @@ https://github.com/user-attachments/assets/1858c5d4-befe-40ad-9e7d-2d15ca564fa7
 
 ---
 
-## 一行安装（免构建、免 API Key、免 CLI 配置）
+## 一行安装（免构建、免 API Key）
 
-AGY Lazy Prompt 内置预构建的单文件界面（`ui/dist/app.html`），**零运行时 npm 依赖**——无需 `npm install`、无需安装 `agy` CLI，也无需任何 API Key。
+AGY Lazy Prompt 内置预构建的单文件界面（`ui/dist/app.html`），**零运行时 npm 依赖**——无需 `npm install`，也无需任何 API Key。
 
 > **前置条件**：`PATH` 中已安装 `node`（`>= 22`）。
 
-**macOS / Linux：**
+**方式 A — Antigravity CLI（最快）：**
+```bash
+agy plugin install https://github.com/ShawTim/agy-lazy-prompt
+```
+
+**方式 B — 手动 `git clone`（无需安装 `agy` CLI）：**
+
+*macOS / Linux：*
 ```bash
 mkdir -p ~/.gemini/config/plugins && \
   git clone https://github.com/ShawTim/agy-lazy-prompt.git ~/.gemini/config/plugins/agy-lazy-prompt
 ```
 
-**Windows (PowerShell)：**
+*Windows (PowerShell)：*
 ```powershell
 New-Item -ItemType Directory -Force "$HOME\.gemini\config\plugins" | Out-Null
 git clone https://github.com/ShawTim/agy-lazy-prompt.git "$HOME\.gemini\config\plugins\agy-lazy-prompt"

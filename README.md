@@ -22,19 +22,26 @@ https://github.com/user-attachments/assets/1858c5d4-befe-40ad-9e7d-2d15ca564fa7
 
 ---
 
-## 1-Line Install (Zero Build, Zero API Keys, Zero CLI Setup)
+## 1-Line Install (Zero Build, Zero API Keys)
 
-AGY Lazy Prompt ships its pre-built single-file UI (`ui/dist/app.html`) with **zero runtime npm dependencies** — no `npm install`, no `agy` CLI, and no API keys required.
+AGY Lazy Prompt ships its pre-built single-file UI (`ui/dist/app.html`) with **zero runtime npm dependencies** — no `npm install` and no API keys required.
 
 > **Prerequisite**: `node` (`>= 22`) available on your `PATH`.
 
-**macOS / Linux:**
+**Option A — Antigravity CLI (fastest):**
+```bash
+agy plugin install https://github.com/ShawTim/agy-lazy-prompt
+```
+
+**Option B — Manual `git clone` (no `agy` CLI required):**
+
+*macOS / Linux:*
 ```bash
 mkdir -p ~/.gemini/config/plugins && \
   git clone https://github.com/ShawTim/agy-lazy-prompt.git ~/.gemini/config/plugins/agy-lazy-prompt
 ```
 
-**Windows (PowerShell):**
+*Windows (PowerShell):*
 ```powershell
 New-Item -ItemType Directory -Force "$HOME\.gemini\config\plugins" | Out-Null
 git clone https://github.com/ShawTim/agy-lazy-prompt.git "$HOME\.gemini\config\plugins\agy-lazy-prompt"
