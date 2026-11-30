@@ -1,0 +1,15 @@
+{
+  "name": "agy-lazy-prompt",
+  "displayName": "Lazy Prompt",
+  "version": "1.0.0",
+  "description": "Native Side Pane with phase-aware AI reply suggestions, 1-click saved prompts, and a docked Quick Composer—zero API keys, zero external CLIs, and real user chat messages.",
+  "logo": "assets/logo.png",
+  "author": "Lazy Prompt Contributors",
+  "homepage": "https://github.com/ShawTim/agy-lazy-prompt#readme",
+  "repository": "https://github.com/ShawTim/agy-lazy-prompt",
+  "suggestedPrompts": [
+    "Open Lazy Prompt in the side pane",
+    "Audit all uncommitted changes (git diff HEAD) for real bugs, race conditions, and missing tests",
+    "Do not edit files yet—trace the exact root cause and propose the smallest safe fix first"
+  ]
+}

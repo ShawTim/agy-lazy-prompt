@@ -1,0 +1,35 @@
+{
+  "name": "agy-lazy-prompt",
+  "version": "1.0.0",
+  "description": "Native Side Pane plugin for Google Antigravity with phase-aware AI reply suggestions, 1-click saved prompts, and a docked Quick Composer.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ShawTim/agy-lazy-prompt.git"
+  },
+  "homepage": "https://github.com/ShawTim/agy-lazy-prompt#readme",
+  "bugs": {
+    "url": "https://github.com/ShawTim/agy-lazy-prompt/issues"
+  },
+  "keywords": [
+    "antigravity",
+    "google-antigravity",
+    "antigravity-plugin",
+    "mcp-app",
+    "prompt-deck",
+    "lazy-prompt",
+    "ai-coding"
+  ],
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "build": "node scripts/build-ui.mjs",
+    "test": "node scripts/smoke-test.mjs"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/ext-apps": "^1.7.5",
+    "esbuild": "^0.28.2"
+  }
+}

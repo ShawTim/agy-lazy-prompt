@@ -1,0 +1,11 @@
+{
+  "command": "node",
+  "args": ["main.mjs"],
+  "restart_policy": "always",
+  "display_name": "Lazy Prompt",
+  "description": "Background suggestion bridge for Lazy Prompt (powers silent ConversationService reply suggestions with zero leftover sidebar chats).",
+  "has_web_ui": false,
+  "agent_permissions": {
+    "allows_user_interactions": false
+  }
+}

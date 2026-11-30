@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "prompt-deck": {
+      "command": "node",
+      "args": ["${PLUGIN_ROOT}/server/mcp-server.mjs"]
+    }
+  }
+}
