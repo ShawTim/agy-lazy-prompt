@@ -10,6 +10,8 @@
 
 > **告别重复手打相同的开发引导提示词。** **AGY Lazy Prompt** 为 **Google Antigravity** 新增原生右侧边栏（**Lazy Prompt**），集成了**上下文阶段感知 AI 建议回复**、**一键常用提示词**（拖拽排序、`{{input}}` 变量填空、JSON 导入/导出）以及**按需弹出的 Quick Composer**——通过官方 MCP Apps SDK 直接发送**真实用户消息**，并原生调用 Antigravity 内置模型在后台生成建议，**免 API Key**、**免额外 CLI**、**不残留侧边栏对话**。
 
+https://github.com/user-attachments/assets/1858c5d4-befe-40ad-9e7d-2d15ca564fa7
+
 ---
 
 ## 8 秒工作流
@@ -114,3 +116,5 @@ npm test
 ## 开源协议
 
 基于 [MIT](LICENSE) 协议开源。打包在 `ui/dist/app.html` 中的第三方开源组件声明请参阅 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+
+*本项目为 Google Antigravity 非官方社区插件，与 Google 无隶属或背书关系。*

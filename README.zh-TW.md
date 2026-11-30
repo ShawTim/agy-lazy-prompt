@@ -10,6 +10,8 @@
 
 > **別再重複手打相同的開發引導提示詞。** **AGY Lazy Prompt** 為 **Google Antigravity** 新增原生右側面板（**Lazy Prompt**），整合**情境感知 AI 建議回覆**、**一鍵常用提示詞**（拖曳排序、`{{input}}` 變數填空、JSON 匯入／匯出）以及**按需彈出的 Quick Composer**——透過官方 MCP Apps SDK 直接送出**真實使用者訊息**，並原生調用 Antigravity 內建模型於背景生成建議，**免 API Key**、**免額外 CLI**、**不殘留側邊欄對話**。
 
+https://github.com/user-attachments/assets/1858c5d4-befe-40ad-9e7d-2d15ca564fa7
+
 ---
 
 ## 8 秒工作流
@@ -114,3 +116,5 @@ npm test
 ## 授權條款
 
 採用 [MIT](LICENSE) 授權。打包進 `ui/dist/app.html` 之第三方開源套件聲明詳見 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+
+*本專案為 Google Antigravity 非官方社群外掛，與 Google 無隸屬或背書關係。*
